@@ -12,4 +12,4 @@ This folder contains:
 
 All project files, including the Colab notebook and processed data:
 
-[Open Google Drive Folder]([PUT_LINK_HERE](https://drive.google.com/drive/folders/1_pYCquFZalSd2bosBkNQxrwN30m9WmtF?usp=sharing))
+[Open Google Drive Folder](https://drive.google.com/drive/folders/1_pYCquFZalSd2bosBkNQxrwN30m9WmtF?usp=sharing)
