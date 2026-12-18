@@ -1,0 +1,5 @@
+Model,Best CV RMSE,Best Parameters
+Linear Regression,1380.1914020701615,Not tuned
+Decision Tree,351.2644129885951,"{'max_depth': 10, 'min_samples_leaf': 5}"
+Random Forest,317.1960782321014,"{'max_depth': None, 'max_features': 0.5, 'min_samples_leaf': 2}"
+Extra Trees,322.83931365695605,"{'max_depth': None, 'max_features': 1.0, 'min_samples_leaf': 2}"

@@ -1,0 +1,2 @@
+best_model,cv_rmse_seconds,test_mse_seconds,test_rmse_seconds,test_r2
+Random Forest,317.1960782321014,86000.5767304837,293.25854928796826,0.8004192816175402
