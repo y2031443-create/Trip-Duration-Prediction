@@ -1,0 +1,14 @@
+# Large datasets & trained models (>100MB GitHub limit)
+train.csv
+cleaned_train.csv
+X_train.csv
+X_test.csv
+y_train.csv
+y_test.csv
+best_model.joblib
+best_model_compressed.joblib
+
+# Python / Jupyter cache
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
